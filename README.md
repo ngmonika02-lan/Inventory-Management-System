@@ -145,4 +145,5 @@ Through this project, I practiced:
 - Add a graphical user interface.
 - Generate downloadable sales reports.
 - Add user authentication.
--
+
+
